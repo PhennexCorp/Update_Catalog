@@ -1,1 +1,2 @@
 Pleiades Ver = 550002
+Vega-Q Ver = 150002
